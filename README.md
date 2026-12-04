@@ -4,7 +4,7 @@ A Python toolkit for government contractors, from datasets kept by [SpecStream](
 
 | Dataset | Size on December 2, 2026 | Page |
 |---|---|---|
-| Federal prime contracts expiring by the end of 2028: incumbent, agency, potential value, end date, set-aside | 306,798 contracts | [/data/expiring-contracts](https://specstream.ai/data/expiring-contracts) |
+| Federal prime contracts expiring by the end of 2028: incumbent, agency, potential value, end date, set-aside | 305,035 contracts | [/data/expiring-contracts](https://specstream.ai/data/expiring-contracts) |
 | Open SAM.gov contract opportunities: title, agency, NAICS, set-aside, response deadline | 6,945 notices, read December 1 | [/data/open-contracts](https://specstream.ai/data/open-contracts) |
 | Federal contract awards by NAICS, agency, state and size: recipient, obligated, potential value, end date | 16,066 lists | [/data/federal-awards](https://specstream.ai/data/federal-awards) |
 
@@ -78,6 +78,12 @@ rows("/data/expiring-contracts/naics/541512", max_cents=500, new_only=True)     
 * Open SAM.gov opportunities: [specstream.ai/data/open-contracts](https://specstream.ai/data/open-contracts)
 * Federal awards: [specstream.ai/data/federal-awards](https://specstream.ai/data/federal-awards)
 * Prices: [specstream.ai/pricing](https://specstream.ai/pricing)
+
+## Free tools and open datasets
+
+* Free tools: [Dataset finder](https://specstream.ai/tools/dataset-finder), [VC investor finder](https://specstream.ai/tools/vc-investor-finder)
+* Open datasets with a DOI on Zenodo: [US federal expiring contracts and EU UK public tenders 2026](https://zenodo.org/records/24808928)
+* Monthly plans: Starter $49, Growth $199, Scale $499 and Enterprise from $2,500, each fee paid back as API credit. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
 
 ## License
 
